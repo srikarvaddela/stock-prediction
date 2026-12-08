@@ -1,0 +1,1 @@
+{"symbol":"TSGB","horizon":4,"records":[{"asOf":"2026-12-04","target":"2027-01-01","createdAt":"2026-12-08T08:44:35.115165+00:00","baseAdjusted":4.03000020980835,"predictedReturn":-0.09958217651205065,"actualReturn":null,"modelId":"ridge10"}]}

@@ -1,0 +1,1 @@
+{"symbol":"GENK","horizon":1,"records":[{"asOf":"2026-12-04","target":"2026-12-11","createdAt":"2026-12-08T08:35:26.608522+00:00","baseAdjusted":0.7170000076293945,"predictedReturn":0.027476088697185565,"actualReturn":null,"modelId":"ridge10"}]}

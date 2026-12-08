@@ -1,1 +1,1 @@
-{"symbol":"SUPA","horizon":1,"records":[]}
+{"symbol":"SUPA","horizon":1,"records":[{"asOf":"2026-12-04","target":"2026-12-11","createdAt":"2026-12-08T08:40:43.870620+00:00","baseAdjusted":3.130000114440918,"predictedReturn":-0.06217402509095973,"actualReturn":null,"modelId":"boost"}]}

@@ -1,3 +1,3 @@
 # Public market research data
 
-Updated 2026-12-09T07:55:44.254Z. 5679 price histories available. Each file retains its own observation and retrieval dates; an update does not guarantee fresh data for every listing. Prices: Yahoo Finance. Directory: Nasdaq Trader. No user data or API keys. Experimental Python models; forecasts are not guaranteed.
+Updated 2026-12-10T11:32:48.305Z. 5678 price histories available. Each file retains its own observation and retrieval dates; an update does not guarantee fresh data for every listing. Prices: Yahoo Finance. Directory: Nasdaq Trader. No user data or API keys. Experimental Python models; forecasts are not guaranteed.

@@ -1,0 +1,1 @@
+{"symbol":"TRLN","horizon":1,"records":[{"asOf":"2026-12-04","target":"2026-12-11","createdAt":"2026-12-10T11:32:14.236552+00:00","baseAdjusted":21.110000610351562,"predictedReturn":-0.006619247076647638,"actualReturn":null,"modelId":"ridge10"}]}

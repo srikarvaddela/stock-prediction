@@ -1,1 +1,1 @@
-{"symbol":"AOMC","horizon":1,"records":[]}
+{"symbol":"AOMC","horizon":1,"records":[{"asOf":"2026-12-11","target":"2026-12-18","createdAt":"2026-12-15T17:00:49.182427+00:00","baseAdjusted":11,"predictedReturn":0.0,"actualReturn":null,"modelId":"flat"}]}

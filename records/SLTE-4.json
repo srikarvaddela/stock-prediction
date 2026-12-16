@@ -1,0 +1,1 @@
+{"symbol":"SLTE","horizon":4,"records":[{"asOf":"2026-12-11","target":"2027-01-08","createdAt":"2026-12-16T10:18:42.390123+00:00","baseAdjusted":7.894583225250244,"predictedReturn":0.05154494451386858,"actualReturn":null,"modelId":"ridge10"}]}

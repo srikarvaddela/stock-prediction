@@ -1,0 +1,1 @@
+{"symbol":"AMBX","horizon":4,"records":[{"asOf":"2026-12-24","target":"2027-01-22","createdAt":"2026-12-30T03:43:24.080904+00:00","baseAdjusted":15.503999710083008,"predictedReturn":-0.08823346056225465,"actualReturn":null,"modelId":"ridge100"}]}
